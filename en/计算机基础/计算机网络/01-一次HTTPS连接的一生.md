@@ -7,7 +7,7 @@ translatedAt: 2026-11-25
 
 # A lifetime of an HTTPS connection
 > In one sentence: **opens a `https://` page, and DNS resolution → TCP three-way handshake → TLS handshake → HTTP request/response → connection reuse or close**; each layer has its own state machine, timeout and failure mode.
-> Positioning: It talks about the network protocol itself and does not involve back-end business processing. For the story after the request enters the server, see `后端/基础概念/01-一次HTTP请求的后端旅程.md`.
+> Positioning: It talks about the network protocol itself and does not involve back-end business processing. For the story after the request enters the server, see `计算机基础/后端/基础概念/01-一次HTTP请求的后端旅程.md`.
 
 ## 1. Layering and packaging
 ```
