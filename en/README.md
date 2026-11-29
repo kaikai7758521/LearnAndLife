@@ -29,6 +29,11 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 - [Cache design and consistency](https://kaikai7758521.github.io/LearnAndLife/#/en/后端/基础概念/03-缓存设计与一致性.md)
 - [Message queue and eventual consistency](https://kaikai7758521.github.io/LearnAndLife/#/en/后端/基础概念/04-消息队列与最终一致性.md)
 - [Service stability design: current limiting, fusing, degradation and observability](https://kaikai7758521.github.io/LearnAndLife/#/en/后端/基础概念/05-服务稳定性设计.md)
+- [API design: REST, gRPC and error contracts](https://kaikai7758521.github.io/LearnAndLife/#/en/后端/基础概念/06-API设计.md)
+
+## Daily Life / Home
+
+- [Home Safety and Emergency Checklist](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/居家/01-居家安全与应急清单.md)
 
 ## Daily Life / Sports
 
@@ -76,10 +81,18 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 - [Flutter in-depth: engine, rendering and engineering](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/iOS/13-Flutter深入.md)
 - [WKWebView detailed explanation: configuration, operation and monitoring](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/iOS/14-WKWebView详解.md)
 
+## Computer Science / Operating Systems
+
+- [Process, Thread and Scheduling](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/操作系统/01-进程、线程与调度.md)
+
 ## Computer Science / Data Structures
 
 - [Arrays and Linked Lists](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/数据结构/01-数组与链表.md)
 - [Data structure - tree](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/数据结构/02-树.md)
+
+## Computer Science / Algorithms / Dynamic Programming
+
+- [Untitled](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/动态规划/01-动态规划入门.md)
 
 ## Computer Science / Algorithms / Basic algorithm
 

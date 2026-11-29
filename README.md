@@ -29,6 +29,11 @@
 - [缓存设计与一致性](https://kaikai7758521.github.io/LearnAndLife/#/后端/基础概念/03-缓存设计与一致性.md)
 - [消息队列与最终一致性](https://kaikai7758521.github.io/LearnAndLife/#/后端/基础概念/04-消息队列与最终一致性.md)
 - [服务稳定性设计：限流、熔断、降级与可观测](https://kaikai7758521.github.io/LearnAndLife/#/后端/基础概念/05-服务稳定性设计.md)
+- [API 设计：REST、gRPC 与错误契约](https://kaikai7758521.github.io/LearnAndLife/#/后端/基础概念/06-API设计.md)
+
+## 日常生活 / 居家
+
+- [居家安全与应急清单](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/居家/01-居家安全与应急清单.md)
 
 ## 日常生活 / 运动
 
@@ -76,10 +81,18 @@
 - [Flutter 深入：引擎、渲染与工程化](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/13-Flutter深入.md)
 - [WKWebView 详解：配置、操作与监控](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/14-WKWebView详解.md)
 
+## 计算机基础 / 操作系统
+
+- [进程、线程与调度](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/操作系统/01-进程、线程与调度.md)
+
 ## 计算机基础 / 数据结构
 
 - [数组与链表](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/数据结构/01-数组与链表.md)
 - [数据结构 - 树](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/数据结构/02-树.md)
+
+## 计算机基础 / 算法 / 动态规划
+
+- [动态规划入门](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/动态规划/01-动态规划入门.md)
 
 ## 计算机基础 / 算法 / 基本算法
 

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-25T16:04:21+00:00",
-  "count": 52,
+  "generatedAt": "2026-11-29T17:42:51+00:00",
+  "count": 56,
   "files": [
     {
       "path": "AI时代技术/基础概念/01-AI常见概念盘点.md",
@@ -113,6 +113,23 @@
       "title": "Service stability design: current limiting, fusing, degradation and observability",
       "description": "",
       "tags": []
+    },
+    {
+      "path": "后端/基础概念/06-API设计.md",
+      "pathEn": "en/后端/基础概念/06-API设计.md",
+      "title": "API design: REST, gRPC and error contracts",
+      "description": "",
+      "tags": []
+    },
+    {
+      "path": "日常生活/居家/01-居家安全与应急清单.md",
+      "pathEn": "en/日常生活/居家/01-居家安全与应急清单.md",
+      "title": "Home Safety and Emergency Checklist",
+      "description": "",
+      "tags": [
+        "home",
+        "Safety"
+      ]
     },
     {
       "path": "日常生活/运动/01-篮球.md",
@@ -321,6 +338,13 @@
       "tags": []
     },
     {
+      "path": "计算机基础/操作系统/01-进程、线程与调度.md",
+      "pathEn": "en/计算机基础/操作系统/01-进程、线程与调度.md",
+      "title": "Process, Thread and Scheduling",
+      "description": "",
+      "tags": []
+    },
+    {
       "path": "计算机基础/数据结构/01-数组与链表.md",
       "pathEn": "en/计算机基础/数据结构/01-数组与链表.md",
       "title": "Arrays and Linked Lists",
@@ -334,6 +358,13 @@
       "path": "计算机基础/数据结构/02-树.md",
       "pathEn": "en/计算机基础/数据结构/02-树.md",
       "title": "Data structure - tree",
+      "description": "",
+      "tags": []
+    },
+    {
+      "path": "计算机基础/算法/动态规划/01-动态规划入门.md",
+      "pathEn": "en/计算机基础/算法/动态规划/01-动态规划入门.md",
+      "title": "Untitled",
       "description": "",
       "tags": []
     },
