@@ -1,8 +1,8 @@
 ---
 title: "A lifetime of an HTTPS connection"
 lang: en
-translatedFrom: dff4afef04cfcb82d11aac58f4cc4c987d0e7403e0cd0c8b743acb81513bf2fa
-translatedAt: 2026-11-25
+translatedFrom: 484b67038a69e2477c2f7c5659d4fbcc86494e78b0e5d5dc9f21503f3f045db1
+translatedAt: 2026-11-29
 ---
 
 # A lifetime of an HTTPS connection

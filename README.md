@@ -22,15 +22,6 @@
 - [建立自己的Agent](https://kaikai7758521.github.io/LearnAndLife/#/AI时代技术/技术实践/01-建立自己的Agent.md)
 - [建立自己的RAG](https://kaikai7758521.github.io/LearnAndLife/#/AI时代技术/技术实践/02-建立自己的RAG.md)
 
-## 后端 / 基础概念
-
-- [一次 HTTP 请求的后端旅程](https://kaikai7758521.github.io/LearnAndLife/#/后端/基础概念/01-一次HTTP请求的后端旅程.md)
-- [数据库索引与事务](https://kaikai7758521.github.io/LearnAndLife/#/后端/基础概念/02-数据库索引与事务.md)
-- [缓存设计与一致性](https://kaikai7758521.github.io/LearnAndLife/#/后端/基础概念/03-缓存设计与一致性.md)
-- [消息队列与最终一致性](https://kaikai7758521.github.io/LearnAndLife/#/后端/基础概念/04-消息队列与最终一致性.md)
-- [服务稳定性设计：限流、熔断、降级与可观测](https://kaikai7758521.github.io/LearnAndLife/#/后端/基础概念/05-服务稳定性设计.md)
-- [API 设计：REST、gRPC 与错误契约](https://kaikai7758521.github.io/LearnAndLife/#/后端/基础概念/06-API设计.md)
-
 ## 日常生活 / 居家
 
 - [居家安全与应急清单](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/居家/01-居家安全与应急清单.md)
@@ -80,6 +71,15 @@
 - [WebView 跨端深入：WKWebView、JSBridge 与混合容器](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/12-WebView跨端深入.md)
 - [Flutter 深入：引擎、渲染与工程化](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/13-Flutter深入.md)
 - [WKWebView 详解：配置、操作与监控](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/14-WKWebView详解.md)
+
+## 计算机基础 / 后端 / 基础概念
+
+- [一次 HTTP 请求的后端旅程](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/01-一次HTTP请求的后端旅程.md)
+- [数据库索引与事务](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/02-数据库索引与事务.md)
+- [缓存设计与一致性](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/03-缓存设计与一致性.md)
+- [消息队列与最终一致性](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/04-消息队列与最终一致性.md)
+- [服务稳定性设计：限流、熔断、降级与可观测](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/05-服务稳定性设计.md)
+- [API 设计：REST、gRPC 与错误契约](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/06-API设计.md)
 
 ## 计算机基础 / 操作系统
 

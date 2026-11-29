@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:42:51+00:00",
+  "generatedAt": "2026-11-29T18:25:16+00:00",
   "count": 56,
   "files": [
     {
@@ -76,48 +76,6 @@
       "path": "AI时代技术/技术实践/02-建立自己的RAG.md",
       "pathEn": "en/AI时代技术/技术实践/02-建立自己的RAG.md",
       "title": "Build your own RAG",
-      "description": "",
-      "tags": []
-    },
-    {
-      "path": "后端/基础概念/01-一次HTTP请求的后端旅程.md",
-      "pathEn": "en/后端/基础概念/01-一次HTTP请求的后端旅程.md",
-      "title": "The backend journey of an HTTP request",
-      "description": "",
-      "tags": []
-    },
-    {
-      "path": "后端/基础概念/02-数据库索引与事务.md",
-      "pathEn": "en/后端/基础概念/02-数据库索引与事务.md",
-      "title": "Database index and transaction",
-      "description": "",
-      "tags": []
-    },
-    {
-      "path": "后端/基础概念/03-缓存设计与一致性.md",
-      "pathEn": "en/后端/基础概念/03-缓存设计与一致性.md",
-      "title": "Cache design and consistency",
-      "description": "",
-      "tags": []
-    },
-    {
-      "path": "后端/基础概念/04-消息队列与最终一致性.md",
-      "pathEn": "en/后端/基础概念/04-消息队列与最终一致性.md",
-      "title": "Message queue and eventual consistency",
-      "description": "",
-      "tags": []
-    },
-    {
-      "path": "后端/基础概念/05-服务稳定性设计.md",
-      "pathEn": "en/后端/基础概念/05-服务稳定性设计.md",
-      "title": "Service stability design: current limiting, fusing, degradation and observability",
-      "description": "",
-      "tags": []
-    },
-    {
-      "path": "后端/基础概念/06-API设计.md",
-      "pathEn": "en/后端/基础概念/06-API设计.md",
-      "title": "API design: REST, gRPC and error contracts",
       "description": "",
       "tags": []
     },
@@ -334,6 +292,48 @@
       "path": "计算机基础/iOS/14-WKWebView详解.md",
       "pathEn": "en/计算机基础/iOS/14-WKWebView详解.md",
       "title": "WKWebView detailed explanation: configuration, operation and monitoring",
+      "description": "",
+      "tags": []
+    },
+    {
+      "path": "计算机基础/后端/基础概念/01-一次HTTP请求的后端旅程.md",
+      "pathEn": "en/计算机基础/后端/基础概念/01-一次HTTP请求的后端旅程.md",
+      "title": "The backend journey of an HTTP request",
+      "description": "",
+      "tags": []
+    },
+    {
+      "path": "计算机基础/后端/基础概念/02-数据库索引与事务.md",
+      "pathEn": "en/计算机基础/后端/基础概念/02-数据库索引与事务.md",
+      "title": "Database index and transaction",
+      "description": "",
+      "tags": []
+    },
+    {
+      "path": "计算机基础/后端/基础概念/03-缓存设计与一致性.md",
+      "pathEn": "en/计算机基础/后端/基础概念/03-缓存设计与一致性.md",
+      "title": "Cache design and consistency",
+      "description": "",
+      "tags": []
+    },
+    {
+      "path": "计算机基础/后端/基础概念/04-消息队列与最终一致性.md",
+      "pathEn": "en/计算机基础/后端/基础概念/04-消息队列与最终一致性.md",
+      "title": "Message queue and eventual consistency",
+      "description": "",
+      "tags": []
+    },
+    {
+      "path": "计算机基础/后端/基础概念/05-服务稳定性设计.md",
+      "pathEn": "en/计算机基础/后端/基础概念/05-服务稳定性设计.md",
+      "title": "Service stability design: current limiting, fusing, degradation and observability",
+      "description": "",
+      "tags": []
+    },
+    {
+      "path": "计算机基础/后端/基础概念/06-API设计.md",
+      "pathEn": "en/计算机基础/后端/基础概念/06-API设计.md",
+      "title": "API design: REST, gRPC and error contracts",
       "description": "",
       "tags": []
     },
