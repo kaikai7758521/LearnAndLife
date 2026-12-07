@@ -39,6 +39,7 @@
 ## 日常生活 / 饮食
 
 - [日常饮食与营养基础](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/饮食/01-日常饮食与营养基础.md)
+- [外食、外卖与聚餐指南](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/饮食/02-外食与外卖指南.md)
 
 ## 电子工程 / 常见基本电路
 
@@ -71,6 +72,7 @@
 - [WebView 跨端深入：WKWebView、JSBridge 与混合容器](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/12-WebView跨端深入.md)
 - [Flutter 深入：引擎、渲染与工程化](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/13-Flutter深入.md)
 - [WKWebView 详解：配置、操作与监控](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/14-WKWebView详解.md)
+- [Swift 并发编程：GCD、async/await 与 Actor](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/15-Swift并发编程.md)
 
 ## 计算机基础 / 后端 / 基础概念
 
@@ -80,10 +82,16 @@
 - [消息队列与最终一致性](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/04-消息队列与最终一致性.md)
 - [服务稳定性设计：限流、熔断、降级与可观测](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/05-服务稳定性设计.md)
 - [API 设计：REST、gRPC 与错误契约](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/06-API设计.md)
+- [分布式系统基础：CAP、一致性与共识](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/07-分布式系统基础.md)
+- [分库分表与数据迁移](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/08-分库分表与数据迁移.md)
+- [认证与授权：Session、JWT 与 OAuth2](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/09-认证与授权.md)
+- [对象存储与文件上传](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/10-对象存储与文件上传.md)
+- [分布式定时任务与调度](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/后端/基础概念/11-分布式定时任务.md)
 
 ## 计算机基础 / 操作系统
 
 - [进程、线程与调度](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/操作系统/01-进程、线程与调度.md)
+- [内存管理与虚拟内存](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/操作系统/02-内存管理与虚拟内存.md)
 
 ## 计算机基础 / 数据结构
 
@@ -96,7 +104,7 @@
 
 ## 计算机基础 / 算法 / 基本算法
 
-- [单例](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/基本算法/01-单例.md)
+- [单例模式](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/基本算法/01-单例.md)
 
 ## 计算机基础 / 算法 / 数组算法
 
@@ -111,10 +119,12 @@
 ## 计算机基础 / 算法 / 树算法
 
 - [重建二叉树](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/树算法/01-重建二叉树.md)
+- [二叉树的遍历：递归、迭代与 Morris](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/树算法/02-二叉树的遍历.md)
 
 ## 计算机基础 / 算法 / 链表和指针
 
 - [倒序打印链表](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/链表和指针/01-倒序打印链表.md)
+- [链表反转与快慢指针](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/链表和指针/02-链表反转与快慢指针.md)
 
 ## 计算机基础 / 编译原理
 
