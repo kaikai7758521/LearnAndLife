@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T18:25:16+00:00",
-  "count": 56,
+  "generatedAt": "2026-12-07T15:27:54+00:00",
+  "count": 66,
   "files": [
     {
       "path": "AI时代技术/基础概念/01-AI常见概念盘点.md",
@@ -137,6 +137,16 @@
       "tags": [
         "diet",
         "healthy"
+      ]
+    },
+    {
+      "path": "日常生活/饮食/02-外食与外卖指南.md",
+      "pathEn": "en/日常生活/饮食/02-外食与外卖指南.md",
+      "title": "Guide to Eating Out, Takeaway and Dining Together",
+      "description": "",
+      "tags": [
+        "diet",
+        "Eating out"
       ]
     },
     {
@@ -296,6 +306,17 @@
       "tags": []
     },
     {
+      "path": "计算机基础/iOS/15-Swift并发编程.md",
+      "pathEn": "en/计算机基础/iOS/15-Swift并发编程.md",
+      "title": "Concurrent programming in Swift: GCD, async/await and Actors",
+      "description": "",
+      "tags": [
+        "iOS",
+        "Swift",
+        "concurrent"
+      ]
+    },
+    {
       "path": "计算机基础/后端/基础概念/01-一次HTTP请求的后端旅程.md",
       "pathEn": "en/计算机基础/后端/基础概念/01-一次HTTP请求的后端旅程.md",
       "title": "The backend journey of an HTTP request",
@@ -338,11 +359,76 @@
       "tags": []
     },
     {
+      "path": "计算机基础/后端/基础概念/07-分布式系统基础.md",
+      "pathEn": "en/计算机基础/后端/基础概念/07-分布式系统基础.md",
+      "title": "Distributed system basics: CAP, consistency and consensus",
+      "description": "",
+      "tags": [
+        "rear end",
+        "distributed",
+        "consistency"
+      ]
+    },
+    {
+      "path": "计算机基础/后端/基础概念/08-分库分表与数据迁移.md",
+      "pathEn": "en/计算机基础/后端/基础概念/08-分库分表与数据迁移.md",
+      "title": "Database sharding and data migration",
+      "description": "",
+      "tags": [
+        "rear end",
+        "database",
+        "Sub-database and sub-table"
+      ]
+    },
+    {
+      "path": "计算机基础/后端/基础概念/09-认证与授权.md",
+      "pathEn": "en/计算机基础/后端/基础概念/09-认证与授权.md",
+      "title": "Authentication and authorization: Session, JWT and OAuth2",
+      "description": "",
+      "tags": [
+        "rear end",
+        "Safety",
+        "Certification"
+      ]
+    },
+    {
+      "path": "计算机基础/后端/基础概念/10-对象存储与文件上传.md",
+      "pathEn": "en/计算机基础/后端/基础概念/10-对象存储与文件上传.md",
+      "title": "Object storage and file upload",
+      "description": "",
+      "tags": [
+        "rear end",
+        "storage",
+        "File upload"
+      ]
+    },
+    {
+      "path": "计算机基础/后端/基础概念/11-分布式定时任务.md",
+      "pathEn": "en/计算机基础/后端/基础概念/11-分布式定时任务.md",
+      "title": "Distributed scheduled tasks and scheduling",
+      "description": "",
+      "tags": [
+        "rear end",
+        "scheduled tasks",
+        "Scheduling"
+      ]
+    },
+    {
       "path": "计算机基础/操作系统/01-进程、线程与调度.md",
       "pathEn": "en/计算机基础/操作系统/01-进程、线程与调度.md",
       "title": "Process, Thread and Scheduling",
       "description": "",
       "tags": []
+    },
+    {
+      "path": "计算机基础/操作系统/02-内存管理与虚拟内存.md",
+      "pathEn": "en/计算机基础/操作系统/02-内存管理与虚拟内存.md",
+      "title": "Memory management and virtual memory",
+      "description": "",
+      "tags": [
+        "operating system",
+        "Memory"
+      ]
     },
     {
       "path": "计算机基础/数据结构/01-数组与链表.md",
@@ -371,9 +457,13 @@
     {
       "path": "计算机基础/算法/基本算法/01-单例.md",
       "pathEn": "en/计算机基础/算法/基本算法/01-单例.md",
-      "title": "Singleton",
+      "title": "Singleton pattern",
       "description": "",
-      "tags": []
+      "tags": [
+        "design pattern",
+        "iOS",
+        "Java"
+      ]
     },
     {
       "path": "计算机基础/算法/数组算法/01-数组中的重复数字.md",
@@ -411,11 +501,33 @@
       "tags": []
     },
     {
+      "path": "计算机基础/算法/树算法/02-二叉树的遍历.md",
+      "pathEn": "en/计算机基础/算法/树算法/02-二叉树的遍历.md",
+      "title": "Binary tree traversal: recursion, iteration and Morris",
+      "description": "",
+      "tags": [
+        "algorithm",
+        "Binary tree",
+        "Swift"
+      ]
+    },
+    {
       "path": "计算机基础/算法/链表和指针/01-倒序打印链表.md",
       "pathEn": "en/计算机基础/算法/链表和指针/01-倒序打印链表.md",
       "title": "Print linked list in reverse order",
       "description": "",
       "tags": []
+    },
+    {
+      "path": "计算机基础/算法/链表和指针/02-链表反转与快慢指针.md",
+      "pathEn": "en/计算机基础/算法/链表和指针/02-链表反转与快慢指针.md",
+      "title": "Linked list reversal and fast and slow pointers",
+      "description": "",
+      "tags": [
+        "algorithm",
+        "linked list",
+        "Swift"
+      ]
     },
     {
       "path": "计算机基础/编译原理/01-编译流程总览.md",

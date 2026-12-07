@@ -39,6 +39,7 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 ## Daily Life / Diet
 
 - [Daily diet and nutrition basics](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/饮食/01-日常饮食与营养基础.md)
+- [Guide to Eating Out, Takeaway and Dining Together](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/饮食/02-外食与外卖指南.md)
 
 ## Electronic Engineering / Common Basic Circuits
 
@@ -71,6 +72,7 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 - [WebView cross-terminal in-depth: WKWebView, JSBridge and hybrid containers](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/iOS/12-WebView跨端深入.md)
 - [Flutter in-depth: engine, rendering and engineering](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/iOS/13-Flutter深入.md)
 - [WKWebView detailed explanation: configuration, operation and monitoring](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/iOS/14-WKWebView详解.md)
+- [Concurrent programming in Swift: GCD, async/await and Actors](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/iOS/15-Swift并发编程.md)
 
 ## Computer Science / Backend / Basic Concepts
 
@@ -80,10 +82,16 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 - [Message queue and eventual consistency](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/后端/基础概念/04-消息队列与最终一致性.md)
 - [Service stability design: current limiting, fusing, degradation and observability](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/后端/基础概念/05-服务稳定性设计.md)
 - [API design: REST, gRPC and error contracts](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/后端/基础概念/06-API设计.md)
+- [Distributed system basics: CAP, consistency and consensus](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/后端/基础概念/07-分布式系统基础.md)
+- [Database sharding and data migration](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/后端/基础概念/08-分库分表与数据迁移.md)
+- [Authentication and authorization: Session, JWT and OAuth2](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/后端/基础概念/09-认证与授权.md)
+- [Object storage and file upload](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/后端/基础概念/10-对象存储与文件上传.md)
+- [Distributed scheduled tasks and scheduling](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/后端/基础概念/11-分布式定时任务.md)
 
 ## Computer Science / Operating Systems
 
 - [Process, Thread and Scheduling](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/操作系统/01-进程、线程与调度.md)
+- [Memory management and virtual memory](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/操作系统/02-内存管理与虚拟内存.md)
 
 ## Computer Science / Data Structures
 
@@ -96,7 +104,7 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 
 ## Computer Science / Algorithms / Basic algorithm
 
-- [Singleton](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/基本算法/01-单例.md)
+- [Singleton pattern](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/基本算法/01-单例.md)
 
 ## Computer Science / Algorithms / Array arithmetic
 
@@ -111,10 +119,12 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 ## Computer Science / Algorithms / Tree Algorithms
 
 - [Reconstructs the binary tree](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/树算法/01-重建二叉树.md)
+- [Binary tree traversal: recursion, iteration and Morris](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/树算法/02-二叉树的遍历.md)
 
 ## Computer Science / Algorithms / Linked Lists and Pointers
 
 - [Print linked list in reverse order](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/链表和指针/01-倒序打印链表.md)
+- [Linked list reversal and fast and slow pointers](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/链表和指针/02-链表反转与快慢指针.md)
 
 ## Computer Science / Compilers
 
