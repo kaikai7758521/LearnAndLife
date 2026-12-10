@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T15:27:54+00:00",
-  "count": 66,
+  "generatedAt": "2026-12-10T02:07:37+08:00",
+  "count": 69,
   "files": [
     {
       "path": "AI时代技术/基础概念/01-AI常见概念盘点.md",
@@ -66,6 +66,17 @@
       "tags": []
     },
     {
+      "path": "AI时代技术/基础概念/10-多模态大模型.md",
+      "pathEn": "en/AI时代技术/基础概念/10-多模态大模型.md",
+      "title": "Fundamentals of Multimodal Large Models",
+      "description": "",
+      "tags": [
+        "AI",
+        "Multimodal",
+        "Large Model"
+      ]
+    },
+    {
       "path": "AI时代技术/技术实践/01-建立自己的Agent.md",
       "pathEn": "en/AI时代技术/技术实践/01-建立自己的Agent.md",
       "title": "Build your own Agent",
@@ -87,6 +98,17 @@
       "tags": [
         "home",
         "Safety"
+      ]
+    },
+    {
+      "path": "日常生活/居家/02-家庭药箱与用药安全.md",
+      "pathEn": "en/日常生活/居家/02-家庭药箱与用药安全.md",
+      "title": "Home Medicine Cabinet and Medication Safety",
+      "description": "",
+      "tags": [
+        "• At home",
+        "HEALTH",
+        "Medication Safety"
       ]
     },
     {
@@ -453,6 +475,17 @@
       "title": "Untitled",
       "description": "",
       "tags": []
+    },
+    {
+      "path": "计算机基础/算法/动态规划/02-背包问题.md",
+      "pathEn": "en/计算机基础/算法/动态规划/02-背包问题.md",
+      "title": "Knapsack problem: 0/1, complete and multiple knapsacks",
+      "description": "",
+      "tags": [
+        "Algorithm",
+        "Dynamic programming",
+        "Swift"
+      ]
     },
     {
       "path": "计算机基础/算法/基本算法/01-单例.md",

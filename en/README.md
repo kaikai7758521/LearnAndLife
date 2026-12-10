@@ -16,6 +16,7 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 - [Embedding and vector retrieval principle](https://kaikai7758521.github.io/LearnAndLife/#/en/AI时代技术/基础概念/07-Embedding与向量检索原理.md)
 - [Fine-tuning and alignment: SFT / LoRA / RLHF / DPO](https://kaikai7758521.github.io/LearnAndLife/#/en/AI时代技术/基础概念/08-微调与对齐.md)
 - [Large model inference and deployment](https://kaikai7758521.github.io/LearnAndLife/#/en/AI时代技术/基础概念/09-大模型推理与部署.md)
+- [Fundamentals of Multimodal Large Models](https://kaikai7758521.github.io/LearnAndLife/#/en/AI时代技术/基础概念/10-多模态大模型.md)
 
 ## AI Technology / Hands-on Practice
 
@@ -25,6 +26,7 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 ## Daily Life / Home
 
 - [Home Safety and Emergency Checklist](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/居家/01-居家安全与应急清单.md)
+- [Home Medicine Cabinet and Medication Safety](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/居家/02-家庭药箱与用药安全.md)
 
 ## Daily Life / Sports
 
@@ -101,6 +103,7 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 ## Computer Science / Algorithms / Dynamic Programming
 
 - [Untitled](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/动态规划/01-动态规划入门.md)
+- [Knapsack problem: 0/1, complete and multiple knapsacks](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/动态规划/02-背包问题.md)
 
 ## Computer Science / Algorithms / Basic algorithm
 

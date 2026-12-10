@@ -16,6 +16,7 @@
 - [Embedding 与向量检索原理](https://kaikai7758521.github.io/LearnAndLife/#/AI时代技术/基础概念/07-Embedding与向量检索原理.md)
 - [微调与对齐：SFT / LoRA / RLHF / DPO](https://kaikai7758521.github.io/LearnAndLife/#/AI时代技术/基础概念/08-微调与对齐.md)
 - [大模型推理与部署](https://kaikai7758521.github.io/LearnAndLife/#/AI时代技术/基础概念/09-大模型推理与部署.md)
+- [多模态大模型基础](https://kaikai7758521.github.io/LearnAndLife/#/AI时代技术/基础概念/10-多模态大模型.md)
 
 ## AI时代技术 / 技术实践
 
@@ -25,6 +26,7 @@
 ## 日常生活 / 居家
 
 - [居家安全与应急清单](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/居家/01-居家安全与应急清单.md)
+- [家庭药箱与用药安全](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/居家/02-家庭药箱与用药安全.md)
 
 ## 日常生活 / 运动
 
@@ -101,6 +103,7 @@
 ## 计算机基础 / 算法 / 动态规划
 
 - [动态规划入门](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/动态规划/01-动态规划入门.md)
+- [背包问题：0/1、完全与多重背包](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/动态规划/02-背包问题.md)
 
 ## 计算机基础 / 算法 / 基本算法
 
