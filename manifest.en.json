@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T15:04:03+00:00",
-  "count": 69,
+  "generatedAt": "2026-12-12T17:49:31+00:00",
+  "count": 80,
   "files": [
     {
       "path": "AI时代技术/基础概念/01-AI常见概念盘点.md",
@@ -91,6 +91,17 @@
       "tags": []
     },
     {
+      "path": "AI时代技术/技术实践/03-AI辅助编程实践.md",
+      "pathEn": "en/AI时代技术/技术实践/03-AI辅助编程实践.md",
+      "title": "AI-assisted programming practice: turning generated code into deliverable code",
+      "description": "",
+      "tags": [
+        "AI",
+        "programming",
+        "engineering practice"
+      ]
+    },
+    {
       "path": "日常生活/居家/01-居家安全与应急清单.md",
       "pathEn": "en/日常生活/居家/01-居家安全与应急清单.md",
       "title": "Home Safety and Emergency Checklist",
@@ -109,6 +120,39 @@
         "• At home",
         "HEALTH",
         "Medication Safety"
+      ]
+    },
+    {
+      "path": "日常生活/居家/03-租房入住与退租检查.md",
+      "pathEn": "en/日常生活/居家/03-租房入住与退租检查.md",
+      "title": "Rental check-in and check-out inspection",
+      "description": "",
+      "tags": [
+        "home",
+        "rent a house",
+        "Checklist"
+      ]
+    },
+    {
+      "path": "日常生活/居家/04-家电清洁与日常保养.md",
+      "pathEn": "en/日常生活/居家/04-家电清洁与日常保养.md",
+      "title": "Household appliance cleaning and daily maintenance",
+      "description": "",
+      "tags": [
+        "home",
+        "Home appliances",
+        "clean"
+      ]
+    },
+    {
+      "path": "日常生活/居家/05-室内空气质量与通风.md",
+      "pathEn": "en/日常生活/居家/05-室内空气质量与通风.md",
+      "title": "Indoor air quality and ventilation",
+      "description": "",
+      "tags": [
+        "home",
+        "healthy",
+        "air quality"
       ]
     },
     {
@@ -148,6 +192,17 @@
       "description": "",
       "tags": [
         "fishing",
+        "outdoor"
+      ]
+    },
+    {
+      "path": "日常生活/钓鱼/02-路亚入门.md",
+      "pathEn": "en/日常生活/钓鱼/02-路亚入门.md",
+      "title": "Introduction to Lures: Equipment, Bait and Finding Fish",
+      "description": "",
+      "tags": [
+        "fishing",
+        "lure",
         "outdoor"
       ]
     },
@@ -202,11 +257,44 @@
       ]
     },
     {
+      "path": "电子工程/常见基本电路/04-接口电路与电平转换.md",
+      "pathEn": "en/电子工程/常见基本电路/04-接口电路与电平转换.md",
+      "title": "Common interface circuits and level conversion",
+      "description": "",
+      "tags": [
+        "Electronic Engineering",
+        "interface",
+        "Level conversion"
+      ]
+    },
+    {
+      "path": "电子工程/常见基本电路/05-电机与驱动电路.md",
+      "pathEn": "en/电子工程/常见基本电路/05-电机与驱动电路.md",
+      "title": "Motor and drive circuit basics",
+      "description": "",
+      "tags": [
+        "Electronic Engineering",
+        "motor",
+        "drive"
+      ]
+    },
+    {
       "path": "电子工程/电路案例/01-桨板推进器.md",
       "pathEn": "en/电子工程/电路案例/01-桨板推进器.md",
       "title": "Paddle electric propeller circuit design notes",
       "description": "",
       "tags": []
+    },
+    {
+      "path": "电子工程/电路案例/02-智能家居温湿度节点.md",
+      "pathEn": "en/电子工程/电路案例/02-智能家居温湿度节点.md",
+      "title": "Circuit Case: Smart Home Temperature and Humidity Node",
+      "description": "",
+      "tags": [
+        "Electronic Engineering",
+        "Circuit case",
+        "ESP32"
+      ]
     },
     {
       "path": "计算机基础/JavaScript/01-变量与类型.md",
@@ -336,6 +424,17 @@
         "iOS",
         "Swift",
         "concurrent"
+      ]
+    },
+    {
+      "path": "计算机基础/iOS/16-推送与后台任务.md",
+      "pathEn": "en/计算机基础/iOS/16-推送与后台任务.md",
+      "title": "IOS push and background tasks",
+      "description": "",
+      "tags": [
+        "iOS",
+        "push",
+        "Background tasks"
       ]
     },
     {
@@ -470,6 +569,17 @@
       "tags": []
     },
     {
+      "path": "计算机基础/数据结构/03-哈希表与冲突处理.md",
+      "pathEn": "en/计算机基础/数据结构/03-哈希表与冲突处理.md",
+      "title": "Hash tables and conflict handling",
+      "description": "",
+      "tags": [
+        "data structure",
+        "Hash table",
+        "Swift"
+      ]
+    },
+    {
       "path": "计算机基础/算法/动态规划/01-动态规划入门.md",
       "pathEn": "en/计算机基础/算法/动态规划/01-动态规划入门.md",
       "title": "Untitled",
@@ -484,6 +594,17 @@
       "tags": [
         "Algorithm",
         "Dynamic programming",
+        "Swift"
+      ]
+    },
+    {
+      "path": "计算机基础/算法/动态规划/03-序列DP.md",
+      "pathEn": "en/计算机基础/算法/动态规划/03-序列DP.md",
+      "title": "Sequence dynamic programming: LCS, edit distance and LIS",
+      "description": "",
+      "tags": [
+        "algorithm",
+        "dynamic programming",
         "Swift"
       ]
     },

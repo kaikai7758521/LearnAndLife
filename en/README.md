@@ -22,11 +22,15 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 
 - [Build your own Agent](https://kaikai7758521.github.io/LearnAndLife/#/en/AI时代技术/技术实践/01-建立自己的Agent.md)
 - [Build your own RAG](https://kaikai7758521.github.io/LearnAndLife/#/en/AI时代技术/技术实践/02-建立自己的RAG.md)
+- [AI-assisted programming practice: turning generated code into deliverable code](https://kaikai7758521.github.io/LearnAndLife/#/en/AI时代技术/技术实践/03-AI辅助编程实践.md)
 
 ## Daily Life / Home
 
 - [Home Safety and Emergency Checklist](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/居家/01-居家安全与应急清单.md)
 - [Home Medicine Cabinet and Medication Safety](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/居家/02-家庭药箱与用药安全.md)
+- [Rental check-in and check-out inspection](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/居家/03-租房入住与退租检查.md)
+- [Household appliance cleaning and daily maintenance](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/居家/04-家电清洁与日常保养.md)
+- [Indoor air quality and ventilation](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/居家/05-室内空气质量与通风.md)
 
 ## Daily Life / Sports
 
@@ -37,6 +41,7 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 ## Daily Life / Fishing
 
 - [Introduction to fishing: equipment, fishing techniques and safety](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/钓鱼/01-钓鱼入门.md)
+- [Introduction to Lures: Equipment, Bait and Finding Fish](https://kaikai7758521.github.io/LearnAndLife/#/en/日常生活/钓鱼/02-路亚入门.md)
 
 ## Daily Life / Diet
 
@@ -48,10 +53,13 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 - [Minimal system circuit including chip](https://kaikai7758521.github.io/LearnAndLife/#/en/电子工程/常见基本电路/01-最小系统.md)
 - [A brief introduction to chip circuits](https://kaikai7758521.github.io/LearnAndLife/#/en/电子工程/常见基本电路/02-芯片电路.md)
 - [Power circuit basics: LDO and DC-DC](https://kaikai7758521.github.io/LearnAndLife/#/en/电子工程/常见基本电路/03-电源电路基础.md)
+- [Common interface circuits and level conversion](https://kaikai7758521.github.io/LearnAndLife/#/en/电子工程/常见基本电路/04-接口电路与电平转换.md)
+- [Motor and drive circuit basics](https://kaikai7758521.github.io/LearnAndLife/#/en/电子工程/常见基本电路/05-电机与驱动电路.md)
 
 ## Electronic Engineering / Circuit Projects
 
 - [Paddle electric propeller circuit design notes](https://kaikai7758521.github.io/LearnAndLife/#/en/电子工程/电路案例/01-桨板推进器.md)
+- [Circuit Case: Smart Home Temperature and Humidity Node](https://kaikai7758521.github.io/LearnAndLife/#/en/电子工程/电路案例/02-智能家居温湿度节点.md)
 
 ## Computer Science / JavaScript
 
@@ -75,6 +83,7 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 - [Flutter in-depth: engine, rendering and engineering](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/iOS/13-Flutter深入.md)
 - [WKWebView detailed explanation: configuration, operation and monitoring](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/iOS/14-WKWebView详解.md)
 - [Concurrent programming in Swift: GCD, async/await and Actors](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/iOS/15-Swift并发编程.md)
+- [IOS push and background tasks](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/iOS/16-推送与后台任务.md)
 
 ## Computer Science / Backend / Basic Concepts
 
@@ -99,11 +108,13 @@ Markdown study notes organized by **learning area / topic / detail**. This is th
 
 - [Arrays and Linked Lists](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/数据结构/01-数组与链表.md)
 - [Data structure - tree](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/数据结构/02-树.md)
+- [Hash tables and conflict handling](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/数据结构/03-哈希表与冲突处理.md)
 
 ## Computer Science / Algorithms / Dynamic Programming
 
 - [Untitled](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/动态规划/01-动态规划入门.md)
 - [Knapsack problem: 0/1, complete and multiple knapsacks](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/动态规划/02-背包问题.md)
+- [Sequence dynamic programming: LCS, edit distance and LIS](https://kaikai7758521.github.io/LearnAndLife/#/en/计算机基础/算法/动态规划/03-序列DP.md)
 
 ## Computer Science / Algorithms / Basic algorithm
 
