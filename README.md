@@ -22,11 +22,15 @@
 
 - [建立自己的Agent](https://kaikai7758521.github.io/LearnAndLife/#/AI时代技术/技术实践/01-建立自己的Agent.md)
 - [建立自己的RAG](https://kaikai7758521.github.io/LearnAndLife/#/AI时代技术/技术实践/02-建立自己的RAG.md)
+- [AI 辅助编程实践：把生成代码变成可交付代码](https://kaikai7758521.github.io/LearnAndLife/#/AI时代技术/技术实践/03-AI辅助编程实践.md)
 
 ## 日常生活 / 居家
 
 - [居家安全与应急清单](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/居家/01-居家安全与应急清单.md)
 - [家庭药箱与用药安全](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/居家/02-家庭药箱与用药安全.md)
+- [租房入住与退租检查](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/居家/03-租房入住与退租检查.md)
+- [家电清洁与日常保养](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/居家/04-家电清洁与日常保养.md)
+- [室内空气质量与通风](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/居家/05-室内空气质量与通风.md)
 
 ## 日常生活 / 运动
 
@@ -37,6 +41,7 @@
 ## 日常生活 / 钓鱼
 
 - [钓鱼入门：装备、钓法与安全](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/钓鱼/01-钓鱼入门.md)
+- [路亚入门：装备、拟饵与找鱼](https://kaikai7758521.github.io/LearnAndLife/#/日常生活/钓鱼/02-路亚入门.md)
 
 ## 日常生活 / 饮食
 
@@ -48,10 +53,13 @@
 - [包含芯片的最小系统电路](https://kaikai7758521.github.io/LearnAndLife/#/电子工程/常见基本电路/01-最小系统.md)
 - [芯片电路的简单介绍](https://kaikai7758521.github.io/LearnAndLife/#/电子工程/常见基本电路/02-芯片电路.md)
 - [电源电路基础：LDO 与 DC-DC](https://kaikai7758521.github.io/LearnAndLife/#/电子工程/常见基本电路/03-电源电路基础.md)
+- [常见接口电路与电平转换](https://kaikai7758521.github.io/LearnAndLife/#/电子工程/常见基本电路/04-接口电路与电平转换.md)
+- [电机与驱动电路基础](https://kaikai7758521.github.io/LearnAndLife/#/电子工程/常见基本电路/05-电机与驱动电路.md)
 
 ## 电子工程 / 电路案例
 
 - [桨板电动推进器电路设计笔记](https://kaikai7758521.github.io/LearnAndLife/#/电子工程/电路案例/01-桨板推进器.md)
+- [电路案例：智能家居温湿度节点](https://kaikai7758521.github.io/LearnAndLife/#/电子工程/电路案例/02-智能家居温湿度节点.md)
 
 ## 计算机基础 / JavaScript
 
@@ -75,6 +83,7 @@
 - [Flutter 深入：引擎、渲染与工程化](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/13-Flutter深入.md)
 - [WKWebView 详解：配置、操作与监控](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/14-WKWebView详解.md)
 - [Swift 并发编程：GCD、async/await 与 Actor](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/15-Swift并发编程.md)
+- [iOS 推送与后台任务](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/iOS/16-推送与后台任务.md)
 
 ## 计算机基础 / 后端 / 基础概念
 
@@ -99,11 +108,13 @@
 
 - [数组与链表](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/数据结构/01-数组与链表.md)
 - [数据结构 - 树](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/数据结构/02-树.md)
+- [哈希表与冲突处理](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/数据结构/03-哈希表与冲突处理.md)
 
 ## 计算机基础 / 算法 / 动态规划
 
 - [动态规划入门](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/动态规划/01-动态规划入门.md)
 - [背包问题：0/1、完全与多重背包](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/动态规划/02-背包问题.md)
+- [序列动态规划：LCS、编辑距离与 LIS](https://kaikai7758521.github.io/LearnAndLife/#/计算机基础/算法/动态规划/03-序列DP.md)
 
 ## 计算机基础 / 算法 / 基本算法
 
